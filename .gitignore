@@ -1,0 +1,62 @@
+# --- Embedded Python virtual environment (do not commit) ---
+Lib/
+Scripts/
+share/
+Include/
+pyvenv.cfg
+
+# --- User data & generated workspace (personal / machine-specific) ---
+dataset_review/
+models/
+
+# Root-level dataset exports (personal)
+/metadata.csv
+/training_data.csv
+/training_dataset.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+# Virtual environments (if created alongside code)
+.venv/
+venv/
+ENV/
+env/
+
+# --- Tools & caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Secrets & local env ---
+.env
+.env.*
+!.env.example
+
+# --- Hugging Face / ML caches (if ever under project root) ---
+.cache/

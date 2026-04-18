@@ -1,0 +1,22 @@
+# Requirements for the Standalone Dataset Review Tool
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+# For CUDA GPU support (faster processing):
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# For CPU only (slower but compatible):
+torch>=2.0.0
+transformers>=4.30.0
+librosa>=0.10.0
+numpy>=1.24.0
+pydub>=0.25.1
+
+# GUI framework
+PySide6>=6.5.0
+
+# Optional performance enhancement (Flash Attention 2)
+# flash-attn>=2.0.0  # Uncomment if you want to use Flash Attention 2
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-qt>=4.2.0
